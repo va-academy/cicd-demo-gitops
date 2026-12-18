@@ -10,4 +10,4 @@ resources:
 images:
   - name: cicd-demo-app
     newName: vaacademy/cicd-demo-app
-    newTag: "b945e234c10805c01c9c971265a49720258e92ed"
+    newTag: "8034cc9e3eb6d84223cc1cbd3c423c83d8f7698a"
