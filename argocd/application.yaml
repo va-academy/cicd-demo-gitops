@@ -9,7 +9,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/vaacademy/cicd-demo-gitops.git
+    repoURL: https://github.com/va-academy/cicd-demo-gitops.git
     targetRevision: main
     path: kubernetes
 
